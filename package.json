@@ -29,7 +29,7 @@
     "opticchat"
   ],
   "bin": {
-    "lensbench-mcp": "./bin/lensbench-mcp.js"
+    "lensbench-mcp": "bin/lensbench-mcp.js"
   },
   "files": [
     "bin/",
