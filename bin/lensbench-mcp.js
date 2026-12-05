@@ -17,8 +17,8 @@ const path = require("node:path");
 const readline = require("node:readline");
 
 const VERSION = "0.4.0";
-const INSTALL_URL = "https://optic.chat/en/install.html";
-const DOWNLOAD_POST = "https://forum.optic.chat/t/topic/29";
+const INSTALL_URL = "https://optic.chat/en/download.html";
+const GITHUB_RELEASES_URL = "https://github.com/OpticChat/lensbench-releases/releases/latest";
 
 const STATIC_TOOLS = [
   {
@@ -301,7 +301,7 @@ function setupMessage() {
     `LensBench local optical engine is not installed yet (${osNote}).`,
     "",
     "Setup in 2 minutes (Free tier includes full sequential ray tracing, optimization, .zmx import/export & MCP):",
-    `1. Download and install LensBench-Setup.exe (code-signed for Windows 10/11 x64): ${INSTALL_URL} (direct release post: ${DOWNLOAD_POST})`,
+    `1. Download and install LensBench-Setup.exe (code-signed for Windows 10/11 x64): ${INSTALL_URL} (direct installer mirror: ${GITHUB_RELEASES_URL})`,
     "2. Sign in once with your free optic.chat account: open the desktop app, or run `<install_dir>\\bridge\\lb.exe login --device` in a terminal.",
     "3. Restart your MCP client (or set `LB_EXE` if installed to a non-standard directory).",
   ].join("\n");
