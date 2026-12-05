@@ -103,3 +103,5 @@ lb mcp-config --client antigravity --lang en --write
 - **Community & Bug Reports**: [https://forum.optic.chat](https://forum.optic.chat)
 - **Contact**: `support@optic.chat`
 - **Launcher License**: MIT (`bin/lensbench-mcp.js` & `py_launcher/` contain zero proprietary optical kernel code; LensBench Desktop itself is governed by the [LensBench Terms of Use](https://optic.chat/en/terms.html)).
+
+<!-- mcp-name: io.github.OpticChat/lensbench-mcp -->

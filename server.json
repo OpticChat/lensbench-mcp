@@ -1,5 +1,5 @@
 {
-  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.OpticChat/lensbench-mcp",
   "title": "LensBench Optical Design",
   "description": "Optical lens design, Zemax .zmx interoperability, ray tracing, MTF, tolerancing & optimization on Windows 10/11 (x64).",
