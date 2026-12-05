@@ -40,7 +40,13 @@ jobs:
           node-version: "22"
           registry-url: "https://registry.npmjs.org"
       - name: Publish to npm via Trusted Publishing (OIDC)
-        run: npm publish --provenance --access public
+        run: |
+          PKG_VER=$(node -p "require('./package.json').version")
+          if npm view "lensbench-mcp@${PKG_VER}" version >/dev/null 2>&1; then
+            echo "lensbench-mcp@${PKG_VER} is already published on npm; skipping."
+          else
+            npm publish --provenance --access public
+          fi
 
   publish-pypi:
     needs: smoke
