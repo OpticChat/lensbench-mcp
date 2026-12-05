@@ -23,7 +23,7 @@ Official [Model Context Protocol (MCP)](https://modelcontextprotocol.io) launche
 
 ### Step 1 — Install LensBench Desktop & Sign In (Windows 10/11 x64)
 
-1. Download the code-signed installer `LensBench-Setup-<version>.exe` from **[optic.chat/en/install.html](https://optic.chat/en/install.html)** ([direct release post with SHA-256](https://forum.optic.chat/t/topic/29)).
+1. Download the code-signed installer `LensBench-Setup-<version>.exe` from **[optic.chat/en/download.html](https://optic.chat/en/download.html)** (Global [GitHub Releases CDN](https://github.com/OpticChat/lensbench-releases/releases/latest) & China Mainland mirror, with SHA-256 checksum).
 2. Sign in once with your free `optic.chat` account inside the desktop app, or from a terminal using the bundled CLI (`bridge\lb.exe` inside your LensBench install folder, default `%LOCALAPPDATA%\Programs\LensBench\bridge\lb.exe`):
    ```powershell
    & "$env:LOCALAPPDATA\Programs\LensBench\bridge\lb.exe" login
