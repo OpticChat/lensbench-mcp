@@ -37,8 +37,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
-          node-version: "22"
-          registry-url: "https://registry.npmjs.org"
+          node-version: "24"
       - name: Publish to npm via Trusted Publishing (OIDC)
         run: |
           PKG_VER=$(node -p "require('./package.json').version")
@@ -66,6 +65,8 @@ jobs:
           python -m build
       - name: Publish to PyPI via Trusted Publishing (OIDC)
         uses: pypa/gh-action-pypi-publish@release/v1
+        with:
+          skip-existing: true
 
   publish-mcp-registry:
     needs: [publish-npm, publish-pypi]
