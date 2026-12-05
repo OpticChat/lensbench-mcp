@@ -1,0 +1,46 @@
+{
+  "name": "lensbench-mcp",
+  "version": "0.4.0",
+  "mcpName": "io.github.OpticChat/lensbench-mcp",
+  "description": "MCP server launcher for LensBench: text-first optical lens design, Zemax .zmx interoperability, ray tracing, tolerancing and optimization with deterministic evidence IDs (Windows 10/11 x64).",
+  "license": "MIT",
+  "author": "OpticChat <support@optic.chat> (https://optic.chat)",
+  "homepage": "https://optic.chat/en/manual/ai.html",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/OpticChat/lensbench-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/OpticChat/lensbench-mcp/issues",
+    "email": "support@optic.chat"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "optics",
+    "optical-design",
+    "lens-design",
+    "ray-tracing",
+    "zemax",
+    "zmx",
+    "mtf",
+    "iso-10110",
+    "lensbench",
+    "opticchat"
+  ],
+  "bin": {
+    "lensbench-mcp": "./bin/lensbench-mcp.js"
+  },
+  "files": [
+    "bin/",
+    "server.json",
+    "manifest.json",
+    "plugin.json",
+    "mcp_config.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "dxt_version": "0.1",
+  "name": "lensbench-mcp",
+  "display_name": "LensBench Optical Design",
+  "version": "0.4.0",
+  "description": "Text-first sequential optical lens design, Zemax .zmx import/export, ray tracing, MTF, tolerancing and optimization with deterministic evidence IDs.",
+  "author": {
+    "name": "OpticChat",
+    "email": "support@optic.chat",
+    "url": "https://optic.chat/en/"
+  },
+  "homepage": "https://optic.chat/en/manual/ai.html",
+  "documentation": "https://optic.chat/en/guide.html",
+  "support": "mailto:support@optic.chat",
+  "license": "MIT",
+  "compatibility": {
+    "platforms": ["win32"]
+  },
+  "server": {
+    "type": "node",
+    "entry_point": "bin/lensbench-mcp.js",
+    "mcp_config": {
+      "command": "node",
+      "args": [
+        "${__dirname}/bin/lensbench-mcp.js",
+        "--root",
+        "${user_config.workspace_root}"
+      ],
+      "env": {
+        "CUDA_VISIBLE_DEVICES": "-1",
+        "PYTHONWARNINGS": "ignore"
+      }
+    }
+  },
+  "user_config": {
+    "workspace_root": {
+      "type": "directory",
+      "title": "Optical Project Directory",
+      "description": "Directory containing your .lens and .zmx files (LensBench MCP strictly sandboxes file access to this folder).",
+      "required": true
+    }
+  }
+}

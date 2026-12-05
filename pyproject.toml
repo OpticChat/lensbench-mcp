@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lensbench-mcp"
+version = "0.4.0"
+description = "MCP server launcher for LensBench: text-first optical lens design, Zemax .zmx interoperability, ray tracing, tolerancing and optimization (Windows 10/11 x64)."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [{ name = "OpticChat", email = "support@optic.chat" }]
+keywords = ["mcp", "optics", "optical-design", "lens-design", "zemax", "zmx", "ray-tracing"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Science/Research",
+  "Intended Audience :: Developers",
+  "Operating System :: Microsoft :: Windows :: Windows 10",
+  "Operating System :: Microsoft :: Windows :: Windows 11",
+  "Programming Language :: Python :: 3",
+  "Topic :: Scientific/Engineering :: Physics",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://optic.chat/en/manual/ai.html"
+Documentation = "https://optic.chat/en/guide.html"
+Repository = "https://github.com/OpticChat/lensbench-mcp"
+Issues = "https://github.com/OpticChat/lensbench-mcp/issues"
+
+[project.scripts]
+lensbench-mcp = "lensbench_mcp_launcher:main"
+
+[tool.setuptools]
+package-dir = { "" = "py_launcher" }
+py-modules = ["lensbench_mcp_launcher"]

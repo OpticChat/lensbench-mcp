@@ -1,0 +1,53 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "io.github.OpticChat/lensbench-mcp",
+  "title": "LensBench Optical Design",
+  "description": "Optical lens design, Zemax .zmx interoperability, ray tracing, MTF, tolerancing & optimization on Windows 10/11 (x64).",
+  "version": "0.4.0",
+  "websiteUrl": "https://optic.chat/en/",
+  "repository": {
+    "url": "https://github.com/OpticChat/lensbench-mcp",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "lensbench-mcp",
+      "version": "0.4.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "packageArguments": [
+        {
+          "type": "named",
+          "name": "--root",
+          "description": "Project workspace root directory (file reads and writes are sandboxed inside this path)",
+          "isRequired": false
+        },
+        {
+          "type": "named",
+          "name": "--toolset",
+          "description": "Toolset mode: auto (default, 33 tools + on-demand discovery) | core | full",
+          "isRequired": false
+        }
+      ]
+    },
+    {
+      "registryType": "pypi",
+      "identifier": "lensbench-mcp",
+      "version": "0.4.0",
+      "runtimeHint": "uvx",
+      "transport": {
+        "type": "stdio"
+      },
+      "packageArguments": [
+        {
+          "type": "named",
+          "name": "--root",
+          "description": "Project workspace root directory (file reads and writes are sandboxed inside this path)",
+          "isRequired": false
+        }
+      ]
+    }
+  ]
+}
