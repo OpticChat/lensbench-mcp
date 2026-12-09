@@ -13,7 +13,7 @@ import subprocess
 import sys
 from pathlib import Path
 
-VERSION = "0.4.0"
+VERSION = "0.4.1"
 INSTALL_URL = "https://optic.chat/en/download.html"
 GITHUB_RELEASES_URL = "https://github.com/OpticChat/lensbench-releases/releases/latest"
 

@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "lensbench-mcp"
-version = "0.4.0"
+version = "0.4.1"
 description = "MCP server launcher for LensBench: text-first optical lens design, Zemax .zmx interoperability, ray tracing, tolerancing and optimization (Windows 10/11 x64)."
 readme = "README.md"
 license = "MIT"

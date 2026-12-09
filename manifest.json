@@ -2,7 +2,7 @@
   "dxt_version": "0.1",
   "name": "lensbench-mcp",
   "display_name": "LensBench Optical Design",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "description": "Text-first sequential optical lens design, Zemax .zmx import/export, ray tracing, MTF, tolerancing and optimization with deterministic evidence IDs.",
   "author": {
     "name": "OpticChat",
