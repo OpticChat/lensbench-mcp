@@ -16,7 +16,7 @@ const fs = require("node:fs");
 const path = require("node:path");
 const readline = require("node:readline");
 
-const VERSION = "0.4.1";
+const VERSION = "0.4.2";
 const INSTALL_URL = "https://optic.chat/en/download.html";
 const GITHUB_RELEASES_URL = "https://github.com/OpticChat/lensbench-releases/releases/latest";
 
