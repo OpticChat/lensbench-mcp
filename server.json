@@ -3,7 +3,7 @@
   "name": "io.github.OpticChat/lensbench-mcp",
   "title": "LensBench Optical Design",
   "description": "Optical lens design, .zmx interop, ray tracing, MTF, tolerancing & optimization (Win 10/11).",
-  "version": "0.4.2",
+  "version": "0.4.5",
   "websiteUrl": "https://optic.chat/en/",
   "repository": {
     "url": "https://github.com/OpticChat/lensbench-mcp",
@@ -13,7 +13,7 @@
     {
       "registryType": "npm",
       "identifier": "lensbench-mcp",
-      "version": "0.4.2",
+      "version": "0.4.5",
       "transport": {
         "type": "stdio"
       },
@@ -35,7 +35,7 @@
     {
       "registryType": "pypi",
       "identifier": "lensbench-mcp",
-      "version": "0.4.2",
+      "version": "0.4.5",
       "runtimeHint": "uvx",
       "transport": {
         "type": "stdio"
