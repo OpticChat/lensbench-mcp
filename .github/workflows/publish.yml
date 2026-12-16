@@ -88,6 +88,16 @@ jobs:
           chmod +x mcp-publisher
       - name: Validate & Publish to Official MCP Registry via GitHub OIDC
         run: |
+          set -euo pipefail
+          SRV_NAME=$(jq -r .name server.json)
+          SRV_VER=$(jq -r .version server.json)
+          SRV_ENC=$(jq -rn --arg n "$SRV_NAME" '$n|@uri')
+          CODE=$(curl --silent --show-error --output /dev/null --write-out '%{http_code}' \
+            "https://registry.modelcontextprotocol.io/v0.1/servers/${SRV_ENC}/versions/${SRV_VER}" || true)
+          if [ "$CODE" = "200" ]; then
+            echo "${SRV_NAME}@${SRV_VER} is already published on the MCP Registry; skipping."
+            exit 0
+          fi
           ./mcp-publisher validate
           ./mcp-publisher login github-oidc
           ./mcp-publisher publish

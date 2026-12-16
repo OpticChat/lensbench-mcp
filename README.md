@@ -35,7 +35,21 @@ Official [Model Context Protocol (MCP)](https://modelcontextprotocol.io) launche
 
 #### Option A: Zero-config via `npx` or `uvx`
 
-Add to your client's MCP configuration (`.mcp.json`, `claude_desktop_config.json`, `~/.cursor/mcp.json`, or `~/.gemini/config/mcp_config.json`):
+**OpenAI Codex** (one-liner, writes `~/.codex/config.toml`):
+
+```powershell
+codex mcp add lensbench -- npx -y lensbench-mcp --root D:/lens-projects
+```
+
+Or add the TOML entry directly to `~/.codex/config.toml` (or project `.codex/config.toml`):
+
+```toml
+[mcp_servers.lensbench]
+command = "npx"
+args = ["-y", "lensbench-mcp", "--root", "D:/lens-projects"]
+```
+
+**Claude Code, Claude Desktop, Cursor, or Google Antigravity** (`.mcp.json`, `claude_desktop_config.json`, `~/.cursor/mcp.json`, or `~/.gemini/config/mcp_config.json`):
 
 ```json
 {
