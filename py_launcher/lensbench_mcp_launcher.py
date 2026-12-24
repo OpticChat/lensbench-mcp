@@ -1,6 +1,6 @@
 """Zero-dependency Python stdio launcher for LensBench MCP (`uvx lensbench-mcp`).
 
-Mirrors bin/lensbench-mcp.js: forwards to local `lb.exe mcp --lang en` when installed,
+Mirrors bin/lensbench-mcp.js: forwards to local `lb.exe mcp --lang en` when installed (no sign-in required for sequential optics),
 or serves a standard JSON-RPC 2.0 setup handshake when LensBench Desktop is not yet installed.
 """
 
@@ -13,7 +13,7 @@ import subprocess
 import sys
 from pathlib import Path
 
-VERSION = "0.5.1"
+VERSION = "0.5.2"
 INSTALL_URL = "https://optic.chat/en/download.html"
 GITHUB_RELEASES_URL = "https://github.com/OpticChat/lensbench-releases/releases/latest"
 
@@ -210,10 +210,10 @@ def setup_message() -> str:
     )
     return (
         f"LensBench local optical engine is not installed yet ({os_note}).\n\n"
-        "Setup in 2 minutes (Free tier includes full sequential ray tracing, optimization, .zmx import/export & MCP):\n"
+        "Setup in 2 minutes (Free tier includes full-core sequential ray tracing, optimization, .zmx import/export & MCP — no sign-in required):\n"
         f"1. Download and install LensBench-Setup.exe (code-signed for Windows 10/11 x64): {INSTALL_URL} (direct installer mirror: {GITHUB_RELEASES_URL})\n"
-        "2. Sign in once with your free optic.chat account: open the desktop app, or run `<install_dir>\\bridge\\lb.exe login --device`.\n"
-        "3. Restart your MCP client (or set `LB_EXE` if installed to a non-standard directory)."
+        "2. Restart your MCP client (or set `LB_EXE` if installed to a non-standard directory) — no account or sign-in required for local sequential optics.\n"
+        "Optional: sign in inside the desktop app or run `<install_dir>\\bridge\\lb.exe login --device` only if you want built-in AI credits, cloud lens gallery downloads, or paid deliverables."
     )
 
 

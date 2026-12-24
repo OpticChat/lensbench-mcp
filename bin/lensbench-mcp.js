@@ -7,7 +7,7 @@
  * 2. If LensBench is not installed yet (new marketplace user or cloud registry
  *    scanner such as Glama / Smithery), serves a lightweight stdio JSON-RPC 2.0
  *    handshake advertising the public sequential tool schemas and returning
- *    actionable install + `lb login --device` instructions on `tools/call`.
+ *    actionable login-free install instructions on `tools/call`.
  */
 "use strict";
 
@@ -16,7 +16,7 @@ const fs = require("node:fs");
 const path = require("node:path");
 const readline = require("node:readline");
 
-const VERSION = "0.5.1";
+const VERSION = "0.5.2";
 const INSTALL_URL = "https://optic.chat/en/download.html";
 const GITHUB_RELEASES_URL = "https://github.com/OpticChat/lensbench-releases/releases/latest";
 
@@ -300,10 +300,10 @@ function setupMessage() {
   return [
     `LensBench local optical engine is not installed yet (${osNote}).`,
     "",
-    "Setup in 2 minutes (Free tier includes full sequential ray tracing, optimization, .zmx import/export & MCP):",
+    "Setup in 2 minutes (Free tier includes full-core sequential ray tracing, optimization, .zmx import/export & MCP — no sign-in required):",
     `1. Download and install LensBench-Setup.exe (code-signed for Windows 10/11 x64): ${INSTALL_URL} (direct installer mirror: ${GITHUB_RELEASES_URL})`,
-    "2. Sign in once with your free optic.chat account: open the desktop app, or run `<install_dir>\\bridge\\lb.exe login --device` in a terminal.",
-    "3. Restart your MCP client (or set `LB_EXE` if installed to a non-standard directory).",
+    "2. Restart your MCP client (or set `LB_EXE` if installed to a non-standard directory) — no account or sign-in required for local sequential optics.",
+    "Optional: sign in inside the desktop app or run `<install_dir>\\bridge\\lb.exe login --device` only if you want built-in AI credits, cloud lens gallery downloads, or paid deliverables.",
   ].join("\n");
 }
 

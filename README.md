@@ -4,7 +4,7 @@
 
 Official [Model Context Protocol (MCP)](https://modelcontextprotocol.io) launcher for **[LensBench](https://optic.chat/en/)** by **OpticChat** (`optic.chat`) — a text-first optical lens design workbench with a built-in native ray-tracing and optimization engine, bidirectional Zemax `.zmx` interoperability, deterministic evidence IDs (`ev-...`) and diff-first human review.
 
-**LensBench ships its own local optical calculation engine and requires no external optical software** — standard MCP and CLI are free across every edition (the Free edition covers learning, evaluation and teaching), letting you connect Claude Code, Claude Desktop, Cursor, VS Code (GitHub Copilot), OpenAI Codex or Google Antigravity with zero `optic.chat` token usage.
+**LensBench ships its own local optical calculation engine and requires no external optical software or sign-in** — basic sequential ray tracing, optimization, `.zmx` import/export, standard MCP and CLI are free and login-free across every edition with full CPU cores enabled (the Free edition covers learning, evaluation and teaching), letting you connect Claude Code, Claude Desktop, Cursor, VS Code (GitHub Copilot), OpenAI Codex or Google Antigravity with zero `optic.chat` token usage.
 
 ---
 
@@ -21,15 +21,10 @@ Official [Model Context Protocol (MCP)](https://modelcontextprotocol.io) launche
 
 ## Quick Setup (2 Minutes)
 
-### Step 1 — Install LensBench Desktop & Sign In (Windows 10/11 x64)
+### Step 1 — Install LensBench Desktop (Windows 10/11 x64, No Sign-In Required)
 
-1. Download the code-signed installer `LensBench-Setup-<version>.exe` from **[optic.chat/en/download.html](https://optic.chat/en/download.html)** (Global [GitHub Releases CDN](https://github.com/OpticChat/lensbench-releases/releases/latest) & China Mainland mirror, with SHA-256 checksum).
-2. Sign in once with your free `optic.chat` account inside the desktop app, or from a terminal using the bundled CLI (`bridge\lb.exe` inside your LensBench install folder, default `%LOCALAPPDATA%\Programs\LensBench\bridge\lb.exe`):
-   ```powershell
-   & "$env:LOCALAPPDATA\Programs\LensBench\bridge\lb.exe" login
-   # Headless / remote session:
-   & "$env:LOCALAPPDATA\Programs\LensBench\bridge\lb.exe" login --device
-   ```
+1. Download and install the code-signed installer `LensBench-Setup-<version>.exe` from **[optic.chat/en/download.html](https://optic.chat/en/download.html)** (Global [GitHub Releases CDN](https://github.com/OpticChat/lensbench-releases/releases/latest) & China Mainland mirror, with SHA-256 checksum).
+2. Ready to use immediately — **no account or sign-in is required** for full-core local sequential ray tracing, optimization, `.zmx` interop, CLI or MCP. *(Optional: if you want built-in AI credits, a 1-day Personal Pro trial, cloud lens gallery downloads, or paid deliverables, sign in inside the desktop app or run `& "$env:LOCALAPPDATA\Programs\LensBench\bridge\lb.exe" login --device`.)*
 
 ### Step 2 — Connect Your MCP Client
 
@@ -107,7 +102,7 @@ lb mcp-config --client antigravity --lang en --write
 ## Privacy & Local Computation
 
 - **Local computation**: Ray tracing, optimization and file I/O run locally on your machine; LensBench **never uploads your design files** (`.lens` prescriptions and scene project files stay on disk).
-- **Online features & diagnostics**: Standard local MCP checks account credentials and logs daily entry-point counts without uploading prescriptions. If you invoke online built-in AI, automated proposals or diagnostic advice, LensBench sends diagnostic information and analysis metrics computed from the design to `optic.chat` servers or backend LLM providers; we cannot rule out that hackers or backend LLM providers could reverse-engineer part or all of a design prescription from those diagnostics. See the full [Privacy Policy](https://optic.chat/en/privacy.html) and [Terms of Use](https://optic.chat/en/terms.html).
+- **Online features & diagnostics**: Standard local sequential MCP runs locally without requiring sign-in; while running, it checks in periodically with sign-in state, a one-way hashed device code and entry point (no account ID or design content when signed out), and the server logs anonymous per-entry-point daily active device counts and public egress IP for 30 days. If you sign in and invoke online built-in AI, automated proposals or diagnostic advice, LensBench sends diagnostic information and analysis metrics computed from the design to `optic.chat` servers or backend LLM providers; we cannot rule out that hackers or backend LLM providers could reverse-engineer part or all of a design prescription from those diagnostics. See the full [Privacy Policy](https://optic.chat/en/privacy.html) and [Terms of Use](https://optic.chat/en/terms.html).
 
 ---
 
