@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "lensbench": {
+      "command": "npx",
+      "args": ["-y", "lensbench-mcp"]
+    }
+  }
+}

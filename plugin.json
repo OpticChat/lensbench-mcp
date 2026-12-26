@@ -1,0 +1,9 @@
+{
+  "name": "lensbench-mcp",
+  "description": "Sequential optical lens design, Zemax .zmx interoperability, ray tracing, MTF, tolerancing and optimization via local LensBench MCP (Windows 10/11 x64).",
+  "suggestedPrompts": [
+    "Create a Cooke triplet lens in demo/ and compute paraxial metrics and RMS spot diagram",
+    "Import a .zmx file, inspect its prescription table, and reconcile EFFL, spot radius and MTF",
+    "Diagnose the dominant Seidel aberrations of the active lens and preview a local optimization"
+  ]
+}
